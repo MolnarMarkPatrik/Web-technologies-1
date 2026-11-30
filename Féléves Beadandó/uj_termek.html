@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Új Alkatrész | Gépész Raktár</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        input[type="text"], textarea, input[type="date"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        input[type="color"] {
+            height: 40px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><span style="color: var(--accent-gold);">Új</span> Alkatrész Rögzítése</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="raktar.html">Készlet</a></li>
+                <li><a href="uj_termek.html">Új Alkatrész</a></li>
+                <li><a href="kapcsolat.html">Kapcsolat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <form id="partForm">
+            
+            <div class="form-group">
+                <label for="partName">Alkatrész megnevezése:</label>
+                <input type="text" id="partName" name="partName">
+                <span id="nameError" style="color: red; font-size: 12px;"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="quantity">Mennyiség (db):</label>
+                <input type="text" id="quantity" name="quantity">
+                <span id="quantityError" style="color: red; font-size: 12px;"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Részletes leírás:</label>
+                <textarea id="description" name="description" rows="4"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Kategória:</label>
+                <input type="radio" id="catMechanical" name="category" value="Mechanikai" checked>
+                <label for="catMechanical" style="display: inline; font-weight: normal;">Mechanikai</label>
+                
+                <input type="radio" id="catElectronic" name="category" value="Elektronikai">
+                <label for="catElectronic" style="display: inline; font-weight: normal;">Elektronikai</label>
+            </div>
+
+            <div class="form-group">
+                <label for="color">Alkatrész színkódja:</label>
+                <input type="color" id="color" name="color" value="#000000">
+            </div>
+
+            <div class="form-group">
+                <label for="arrivalDate">Bevételezés dátuma:</label>
+                <input type="date" id="arrivalDate" name="arrivalDate">
+            </div>
+
+            <div class="form-group">
+                <input type="checkbox" id="fragile" name="fragile">
+                <label for="fragile" style="display: inline;">Törékeny / Finommechanikai alkatrész</label>
+            </div>
+
+            <button type="submit" id="submitBtn">Adatok rögzítése</button>
+        </form>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

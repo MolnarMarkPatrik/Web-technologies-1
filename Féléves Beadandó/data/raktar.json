@@ -1,0 +1,20 @@
+[
+    {
+        "sku": "M-3001",
+        "name": "Hidraulika szivattyú",
+        "category": "Mechanikai",
+        "quantity": 5
+    },
+    {
+        "sku": "E-2040",
+        "name": "Vezérlőpanel relé",
+        "category": "Elektronikai",
+        "quantity": 25
+    },
+    {
+        "sku": "M-8821",
+        "name": "Fogaskerék áttétel",
+        "category": "Mechanikai",
+        "quantity": 2
+    }
+]

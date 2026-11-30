@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapcsolat | Gépész Raktár</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .contact-box {
+            background-color: var(--bg-gray);
+            padding: 20px;
+            border-left: 5px solid var(--primary-blue);
+            margin-bottom: 30px;
+        }
+
+        ol.process-list {
+            line-height: 1.8;
+            margin-top: 15px;
+        }
+
+        ol.process-list li::marker {
+            font-weight: bold;
+            color: var(--accent-gold);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><span style="color: var(--accent-gold);">Rendszergazda</span> Kapcsolat</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="raktar.html">Készlet</a></li>
+                <li><a href="uj_termek.html">Új Alkatrész</a></li>
+                <li><a href="kapcsolat.html">Kapcsolat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2 style="border-bottom: 2px solid var(--accent-gold); padding-bottom: 10px;">Elérhetőségek és Támogatás</h2>
+        
+        <p>Probléma esetén az alábbi csatornákon érheti el a raktár logisztikai és informatikai támogató csapatát:</p>
+
+        <div class="contact-box">
+            <ul style="list-style-type: square;">
+                <li><strong>Központi raktár:</strong> 3515 Miskolc, Egyetemváros</li>
+                <li><strong>Email:</strong> support@gepeszraktar.hu</li>
+                <li><strong>Ügyeleti telefon:</strong> +36 20 123 4567</li>
+            </ul>
+        </div>
+
+        <h3>Hiba bejelentésének menete</h3>
+        <p>Kérjük, ha technikai hibát vagy készleteltérést tapasztal, kövesse az alábbi lépéseket:</p>
+        
+        <ol class="process-list">
+            <li>Készítsen képernyőfotót a hibajelentésről (ha szoftveres a probléma).</li>
+            <li>Jegyezze fel a problémás alkatrész <span style="color: var(--accent-gold); font-weight: bold;">cikkszámát</span>.</li>
+            <li>Küldje el a részleteket a fenti email címre.</li>
+            <li>Sürgős esetben (pl. gyártás leállása) hívja azonnal az ügyeleti telefonszámot.</li>
+        </ol>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
